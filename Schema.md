@@ -38,6 +38,3 @@
 | author_id      | string      |   not null, foreign key    |
 | created-at | date      |    not null    |
 | updated-at | date      |    not null    |
-
-* index on email, unique: true
-* index on session_token, unique: true
