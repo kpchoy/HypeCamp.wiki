@@ -28,7 +28,7 @@
 | created-at | date      |    not null    |
 | updated-at | date      |    not null    |
 
-# Comments:
+# Reviews:
 
 | Column Name        | Data Type     | Details  |
 | ------------- |-------------| -----   |
