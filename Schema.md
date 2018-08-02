@@ -43,7 +43,7 @@
 | id      | integer | not null, primary key    |
 | body      | string      |   not null    |
 | author_id      | integer      |   not null, foreign key    |
-| camp_site_id      | integer      |   not null, foreign key    |
+| campsite_id      | integer      |   not null, foreign key    |
 | created-at | date      |    not null    |
 | updated-at | date      |    not null    |
 
