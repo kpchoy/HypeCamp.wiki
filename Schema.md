@@ -7,8 +7,8 @@
 | last_name      | string      |   not null |
 | password_digest | string      |    not null    |
 | session_token | string      |    not null, indexed, unique    |
-| created-at | date      |    not null    |
-| updated-at | date      |    not null    |
+| created_at | date      |    not null    |
+| updated_at | date      |    not null    |
 
 # Campsite:
 
@@ -21,8 +21,8 @@
 | daily_rate      | integer      |   not null    |
 | state     | string      |   not null    |
 | city      | string      |   not null |
-| created-at | date      |    not null    |
-| updated-at | date      |    not null    |
+| created_at | date      |    not null    |
+| updated_at | date      |    not null    |
 
 # Bookings:
 | Column Name        | Data Type     | Details  |
@@ -33,8 +33,8 @@
 | guests_total       | integer      |   not null |
 | check_in      | string      |   not null, unique |
 | check_out      | string      |   not null, unique |
-| created-at | date      |    not null    |
-| updated-at | date      |    not null    |
+| created_at | date      |    not null    |
+| updated_at | date      |    not null    |
 
 # Reviews:
 
@@ -44,8 +44,8 @@
 | body      | string      |   not null    |
 | author_id      | integer      |   not null, foreign key    |
 | campsite_id      | integer      |   not null, foreign key    |
-| created-at | date      |    not null    |
-| updated-at | date      |    not null    |
+| created_at | date      |    not null    |
+| updated_at | date      |    not null    |
 
 # Campsite Photos:
 | Column Name        | Data Type     | Details  |
@@ -53,8 +53,8 @@
 | id      | integer | not null, primary key    |
 | campsite_id      | integer | not null, indexed, foreign key    |
 | image_url      | string | not null   |
-| created-at | date      |    not null    |
-| updated-at | date      |    not null    |
+| created_at | date      |    not null    |
+| updated_at | date      |    not null    |
 
 # Activities:
 | Column Name        | Data Type     | Details  |
@@ -69,5 +69,5 @@
 | climbing      | boolean      |   not null |
 | swimming      | boolean      |   not null |
 | wildlife_watching      | boolean      |   not null |
-| created-at | date      |    not null    |
-| updated-at | date      |    not null    |
+| created_at | date      |    not null    |
+| updated_at | date      |    not null    |
