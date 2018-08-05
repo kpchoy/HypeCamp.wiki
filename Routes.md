@@ -3,29 +3,67 @@ Our components are organized as follows:
 + `Root`
   + `App`
     + `NavBar`
-    + (main component goes here)
+    + `Homepage`
+    + `SignUp`
+    + `Login`
+    + `CampsiteSearch`
+    + `CampsiteShow`
+    + `CampsiteForm`
     + `Footer`
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 + `/`
   + `Splash`
-+ `/login`
-  + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/campsite`
-  + `CampIndex`
-    + `CampIndexItem`
++ `/login`
+  + `SessionForm`
++ `/campsiteSearch`
+  + `CampsiteSearch`
 + `/users/:userId`
   + `ProfileComponent`
-  + `CampIndex`
-    + `CampIndexItem`
-+ `/camps/new`
-  + `CampForm`
-+ `/camps/:campId`
-  + `CampShow`
-+ `/camp/:campId/edit`
-  + `CampForm`
-+ `/camp/:campId/edit`
-  + `CampForm`
+  + `CampsiteIndex`
+    + `CampsiteIndexItem`
++ `/campsite/new`
+  + `CampsiteForm`
++ `/campsite/:campsiteId`
+  + `CampsiteShow`
++ `/campsite/:campsiteId/edit`
+  + `CampsiteForm`
+
+_______
+
+## Backend Routes
+
+#### HTML
+
++ GET / StaticPagesController#Root
+
+#### API Endpoints
+
+##### `users`
+
++ `GET /api/users` - previous camping history of user
++ `POST /api/users` - sign up
+
+#### `session`
+
++ `POST /api/session` - log in
++ `POST /api/session` - log out
+
+#### `campsite`
+
++ `GET /api/campsites` - return all campsite
++ `GET /api/campsites/:id` - return campsite
++ `POST /api/campsites` - create campsite
++ `POST /api/campsites/:id` - edit campsite
++ `DELETE /api/campsites/:id` - remove campsite
+
+#### `reviews`
+
++ `GET /api/campsites/reviews` - return all review for campsite
++ `GET /api/campsites/:id/reviews/:id` - return review for campsite
++ `POST /api/campsites/:id/reviews` - create review for campsite
++ `POST /api/campsites/:id/reviews/:id` - edit review for campsite
++ `DELETE /api/campsites/:id/reviews/:id` - remove review for campsite 
