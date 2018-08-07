@@ -50,7 +50,7 @@ _______
 #### `session`
 
 + `POST /api/session` - log in
-+ `POST /api/session` - log out
++ `DELETE /api/session` - log out
 
 #### `campsite`
 
