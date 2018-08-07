@@ -55,15 +55,15 @@ _______
 #### `campsite`
 
 + `GET /api/campsites` - return all campsite
-+ `GET /api/campsites/:id` - return campsite
++ `GET /api/campsites/:campsiteId` - return campsite
 + `POST /api/campsites` - create campsite
-+ `POST /api/campsites/:id` - edit campsite
-+ `DELETE /api/campsites/:id` - remove campsite
++ `POST /api/campsites/:campsiteId` - edit campsite
++ `DELETE /api/campsites/:campsiteId` - remove campsite
 
 #### `reviews`
 
-+ `GET /api/campsites/:id/reviews` - return all review for campsite
-+ `GET /api/campsites/:id/reviews/:id` - return review for campsite
-+ `POST /api/campsites/:id/reviews` - create review for campsite
-+ `POST /api/campsites/:id/reviews/:id` - edit review for campsite
-+ `DELETE /api/campsites/:id/reviews/:id` - remove review for campsite 
++ `GET /api/campsites/:campsiteId/reviews` - return all review for campsite
++ `GET /api/campsites/:campsiteId/reviews/:reviewId` - return review for campsite
++ `POST /api/campsites/:campsiteId/reviews` - create review for campsite
++ `POST /api/campsites/:campsiteId/reviews/:reviewId` - edit review for campsite
++ `DELETE /api/campsites/:campsiteId/reviews/:reviewId` - remove review for campsite 
