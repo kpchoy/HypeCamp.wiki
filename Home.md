@@ -1,7 +1,7 @@
 Welcome to the HypeCamp wiki!
  # Hypecamp Proposal
 
-click for [live](#https://hypecamp.herokuapp.com/#/) version 
+click for [live](https://hypecamp.herokuapp.com/#/) version 
 
 + [MVP list](mvp-list)
 + [Schema](schema)
