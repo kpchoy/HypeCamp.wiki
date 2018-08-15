@@ -30,7 +30,7 @@
 | `id`      | integer | not null, primary key    |
 | `campsite_id`      | integer | not null, indexed, foreign key    |
 | `guest_id`      | integer | not null, indexed, foreign key    |
-| `guests_total`       | integer      |   not null |
+| `guests`       | integer      |   not null |
 | `check_in`      | string      |   not null, unique |
 | `check_out`      | string      |   not null, unique |
 | `created-at` | date      |    not null    |
