@@ -55,19 +55,3 @@
 | `image_url`     | string | not null   |
 | `created-at` | date      |    not null    |
 | `updated-at` | date      |    not null    |
-
-# **Activities :**
-| Column Name        | Data Type     | Details  |
-| ------------- |-------------| -----   |
-| `id`      | integer | not null, primary key    |
-| `campsite_id`      | integer | not null   |
-| `biking`      | boolean | not null    |
-| `boating`      | boolean | not null    |
-| `fishing`      | boolean | not null  |
-| `hiking`       | boolean      |   not null |
-| `paddling`      | boolean      |   not null |
-| `climbing`      | boolean      |   not null |
-| `swimming`      | boolean      |   not null |
-| `wildlife_watching`      | boolean      |   not null |
-| `created-at` | date      |    not null    |
-| `updated-at` | date      |    not null    |
